@@ -1,0 +1,1 @@
+{"arch": "EfficientNetB0", "classes": ["rock", "paper", "scissors"], "img_size": 224}

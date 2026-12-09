@@ -1,0 +1,5 @@
+Model,Backbone layers,Fine-tune from,Unfrozen layers,Epochs FE (run/max),Epochs FT (run/max),LR FE,LR FT,Batch,Selected stage (val)
+VGG16,19,block5_conv1,4,15/15,8/8,0.0001,1e-05,32,fine-tuned
+ResNet50,175,conv5_block1_1_conv,32,15/15,7/8,0.0001,1e-05,32,fine-tuned
+MobileNetV2,154,block_13_expand,38,15/15,8/8,0.0001,1e-05,32,fine-tuned
+EfficientNetB0,238,block6a_expand_conv,75,15/15,8/8,0.0001,1e-05,32,fine-tuned
